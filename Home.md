@@ -1,1 +1,1 @@
-Welcome to the troll wiki!
+:trollface:
